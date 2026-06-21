@@ -621,7 +621,7 @@ with st.sidebar:
     ">
         <p style="color: #93C5FD; font-size: 0.65rem; margin: 0 0 2px 0; letter-spacing: 0.08em; text-transform: uppercase;">计量经济学与数据科学实验室</p>
         <p style="color: #F1F5F9; font-size: 0.85rem; font-weight: 600; margin: 0;"><img src="__ICON_SIDEBAR__" style="width:20px;height:20px;vertical-align:middle;margin-right:6px;">实验控制台</p>
-        <p style="color: #94A3B8; font-size: 0.65rem; margin: 4px 0 0 0;">v2.0 Academic Gold Standard</p>
+        <p style="color: #94A3B8; font-size: 0.65rem; margin: 4px 0 0 0;">v2.0 Academic Gold Standard &nbsp;|&nbsp; ✦ Designed by 拾光</p>
     </div>
     """.replace("__ICON_SIDEBAR__", ICON_SIDEBAR), unsafe_allow_html=True)
     st.markdown("<p style='color:#64748B;font-size:0.7rem;margin:0 0 2px 0;letter-spacing:0.04em;'>📍 因果推断方法</p>", unsafe_allow_html=True)
@@ -4572,7 +4572,7 @@ st.markdown("""
     <p style="color: #94A3B8; font-size: 0.68rem; margin: 0; line-height: 1.6;">
         DID &nbsp;·&nbsp; PSM &nbsp;·&nbsp; RDD &nbsp;·&nbsp; IV &nbsp;·&nbsp; System GMM &nbsp;·&nbsp; Double Machine Learning &nbsp;|&nbsp;
         所有数据为本地模拟生成，仅供教学与学术研究使用<br>
-        © 2026 计量经济学与数据科学实验室 &nbsp;|&nbsp; 保留所有权利
+        © 2026 计量经济学与数据科学实验室 &nbsp;|&nbsp; 保留所有权利 &nbsp;|&nbsp; ✦ 拾光
     </p>
 </div>
 """, unsafe_allow_html=True)
