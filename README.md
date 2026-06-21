@@ -2,7 +2,7 @@
 
 重工业级微观计量准实验设计与前沿数据科学交互式研究平台。
 
-**在线体验**：[causal-inference-lab.streamlit.app](https://causal-inference-lab.streamlit.app)
+**在线体验**：[academic-eco.streamlit.app](https://academic-eco.streamlit.app)
 
 ## 模块
 
